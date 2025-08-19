@@ -1,0 +1,64 @@
+{
+  "users": [
+    {
+      "name": "Lucid",
+      "email": "Lucid@gmail.com",
+      "id": 1
+    },
+    {
+      "name": "Test",
+      "email": "Test@gmail.com",
+      "id": 2
+    },
+    {
+      "name": "TestNew",
+      "email": "TestNew@gmail.com",
+      "password": "TestNew@123",
+      "id": 3
+    },
+    {
+      "name": "TestLucid",
+      "email": "TestLucid@gmail.com",
+      "password": "TestLucid@123",
+      "id": 4
+    },
+    {
+      "name": "Test123",
+      "email": "Test123@gmail.com",
+      "password": "Test@123",
+      "id": 5
+    }
+  ],
+  "Restaurant": [
+    {
+      "name": "Res123",
+      "address": "TestAddr",
+      "contact": 1234567890,
+      "id": 1
+    },
+    {
+      "name": "Res123",
+      "address": "TestAddr",
+      "contact": 1234567890,
+      "id": 2
+    },
+    {
+      "name": "Res123",
+      "address": "TestAddr",
+      "contact": 1234567890,
+      "id": 3
+    },
+    {
+      "name": "Res123",
+      "address": "TestAddr",
+      "contact": 1234567890,
+      "id": 5
+    },
+    {
+      "name": "Res123",
+      "address": "TestAddr",
+      "contact": 1234567890,
+      "id": 6
+    }
+  ]
+}
