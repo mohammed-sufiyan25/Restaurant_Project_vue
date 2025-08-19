@@ -1,0 +1,8 @@
+{
+    "name":"restaurantAPI",
+    "web":{
+        "rewrites":{
+            "enable":true
+        }
+    }
+}
